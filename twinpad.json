@@ -1,0 +1,32 @@
+{
+  "poll_hz": 60,
+  "max_pads": 2,
+  "deadzone": 0.06,
+
+  "dpad": "pov",
+  "dpad_axes": { "x": "X", "y": "Y", "invert_y": true },
+
+  "left_stick":  { "x": "X", "y": "Y", "invert_y": true },
+  "right_stick": { "x": "Z", "y": "R", "invert_y": true },
+
+  "buttons": {
+    "1": "Y",
+    "2": "B",
+    "3": "A",
+    "4": "X",
+    "5": "LT",
+    "6": "RT",
+    "7": "LB",
+    "8": "RB",
+    "9": "BACK",
+    "10": "START",
+    "11": "LS",
+    "12": "RS"
+  },
+
+  "match": {
+    "include_name": [],
+    "include_vid_pid": [],
+    "exclude_vid_pid": ["045E:028E"]
+  }
+}
